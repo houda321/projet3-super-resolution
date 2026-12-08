@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.pyc
+.venv/
+.env
+data/raw/
+data/processed/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.zip
+*.tar
+*.tar.gz
+.DS_Store
